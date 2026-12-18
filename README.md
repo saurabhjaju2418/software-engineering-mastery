@@ -1,8 +1,8 @@
 # Software Engineering Mastery
 
-![Tracks](https://img.shields.io/badge/Tracks-7-blue) ![Concepts](https://img.shields.io/badge/Concepts-140-success) ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-orange) ![Java](https://img.shields.io/badge/Java-21-red) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Status-Active-brightgreen) ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-purple)
+![Tracks](https://img.shields.io/badge/Tracks-7-blue) ![Concepts](https://img.shields.io/badge/Concepts-140-success) ![Code Examples](https://img.shields.io/badge/Code%20Examples-140%20runnable-blueviolet) ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-orange) ![Java](https://img.shields.io/badge/Java-21-red) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Status-Active-brightgreen) ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-purple)
 
-> **140 concepts. 7 tracks. Every concept in plain English, with a real-life example and a proof-of-learning task.**
+> **140 concepts. 7 tracks. Every concept in plain English, with a real-life example, a proof-of-learning task — and runnable program code.**
 
 A practical mastery map for software engineers who want strong fundamentals **and** interview/production confidence — without memorising definitions in isolation.
 
@@ -42,15 +42,31 @@ For every concept, do all four steps. Tick the checkbox only after step 4.
 
 ## The 7 tracks
 
-| # | Track | Concepts | Outcome |
+| # | Track | Concepts | Runnable code |
 |---|---|---:|---|
-| 1 | [DSA — Data Structures & Algorithms](#dsa--data-structures--algorithms) | 20 | See track table |
-| 2 | [System Design](#system-design) | 20 | See track table |
-| 3 | [SQL & Databases](#sql--databases) | 20 | See track table |
-| 4 | [APIs](#apis) | 20 | See track table |
-| 5 | [Microservices](#microservices) | 20 | See track table |
-| 6 | [Computer Networks](#computer-networks) | 20 | See track table |
-| 7 | [Linux & DevOps Foundations](#linux--devops-foundations) | 20 | See track table |
+| 1 | [DSA — Data Structures & Algorithms](#dsa--data-structures--algorithms) | 20 | [DsaExamples.java](examples/01-dsa/DsaExamples.java) |
+| 2 | [System Design](#system-design) | 20 | [SystemDesignExamples.java](examples/02-system-design/SystemDesignExamples.java) |
+| 3 | [SQL & Databases](#sql--databases) | 20 | [sql-examples.sql](examples/03-sql/sql-examples.sql) |
+| 4 | [APIs](#apis) | 20 | [ApiExamples.java](examples/04-apis/ApiExamples.java) |
+| 5 | [Microservices](#microservices) | 20 | [MicroservicesExamples.java](examples/05-microservices/MicroservicesExamples.java) |
+| 6 | [Computer Networks](#computer-networks) | 20 | [NetworksExamples.java](examples/06-networks/NetworksExamples.java) |
+| 7 | [Linux & DevOps Foundations](#linux--devops-foundations) | 20 | [linux-examples.sh](examples/07-linux/linux-examples.sh) |
+
+## Program code — run every concept
+
+All 140 concepts have a small runnable program in [examples/](examples/README.md) — one demo per concept, in the same order as each track table below. No frameworks, no build tool, no dependencies.
+
+```bash
+java examples/01-dsa/DsaExamples.java                 # DSA (Java 21)
+java examples/02-system-design/SystemDesignExamples.java
+java examples/04-apis/ApiExamples.java
+java examples/05-microservices/MicroservicesExamples.java
+java examples/06-networks/NetworksExamples.java
+sqlite3 :memory: < examples/03-sql/sql-examples.sql   # SQL, fresh DB
+bash examples/07-linux/linux-examples.sh              # Linux, safe sandbox
+```
+
+Learn by running, then changing one input and predicting the output before you re-run. Full index and requirements: [examples/README.md](examples/README.md).
 
 ## 14-week plan (summary)
 
@@ -72,6 +88,8 @@ Daily rhythm (90 min): 20 min concept · 40 min proof task · 15 min revision ·
 ---
 
 ## DSA — Data Structures & Algorithms
+
+**Code:** [examples/01-dsa/DsaExamples.java](examples/01-dsa/DsaExamples.java) — 20 runnable Java demos, same order as the table.
 
 | Done | # | Concept | Plain-English meaning | Real-life example | Practice / proof |
 |---|---:|---|---|---|---|
@@ -98,6 +116,8 @@ Daily rhythm (90 min): 20 min concept · 40 min proof task · 15 min revision ·
 
 ## System Design
 
+**Code:** [examples/02-system-design/SystemDesignExamples.java](examples/02-system-design/SystemDesignExamples.java) — 20 runnable simulations (cache, rate limiter, saga, fan-out…).
+
 | Done | # | Concept | Plain-English meaning | Real-life example | Practice / proof |
 |---|---:|---|---|---|---|
 | ☐ | 1 | **Requirements & estimation** | Clarify functional/non-functional needs; estimate QPS, storage, bandwidth | Designing WhatsApp: messages/day decides servers before coding | Back-of-envelope for URL shortener and chat |
@@ -122,6 +142,8 @@ Daily rhythm (90 min): 20 min concept · 40 min proof task · 15 min revision ·
 | ☐ | 20 | **Cost, capacity & evolution** | Design for today's scale, plan seams for 10x; cost per request | Small cafe first, expand kitchen when queues prove demand | Re-design MVP at 1x/10x/100x with cost table |
 
 ## SQL & Databases
+
+**Code:** [examples/03-sql/sql-examples.sql](examples/03-sql/sql-examples.sql) — 20 sections, runs end-to-end on SQLite; Postgres notes in comments.
 
 | Done | # | Concept | Plain-English meaning | Real-life example | Practice / proof |
 |---|---:|---|---|---|---|
@@ -148,6 +170,8 @@ Daily rhythm (90 min): 20 min concept · 40 min proof task · 15 min revision ·
 
 ## APIs
 
+**Code:** [examples/04-apis/ApiExamples.java](examples/04-apis/ApiExamples.java) — 20 JDK-only Java demos (JWT, idempotency, ETag, webhooks…).
+
 | Done | # | Concept | Plain-English meaning | Real-life example | Practice / proof |
 |---|---:|---|---|---|---|
 | ☐ | 1 | **REST resources & HTTP methods** | Nouns + GET/POST/PUT/PATCH/DELETE semantics | Library: GET book, POST new book, DELETE book record | Design CRUD for orders; PUT vs PATCH examples |
@@ -172,6 +196,8 @@ Daily rhythm (90 min): 20 min concept · 40 min proof task · 15 min revision ·
 | ☐ | 20 | **API lifecycle & developer experience** | Docs, sandbox, SDKs, changelog, deprecation policy | New joiner integrates in one day using sandbox + examples | Publish docs, Postman collection, changelog discipline |
 
 ## Microservices
+
+**Code:** [examples/05-microservices/MicroservicesExamples.java](examples/05-microservices/MicroservicesExamples.java) — 20 runnable simulations (outbox, circuit breaker, CQRS…).
 
 | Done | # | Concept | Plain-English meaning | Real-life example | Practice / proof |
 |---|---:|---|---|---|---|
@@ -198,6 +224,8 @@ Daily rhythm (90 min): 20 min concept · 40 min proof task · 15 min revision ·
 
 ## Computer Networks
 
+**Code:** [examples/06-networks/NetworksExamples.java](examples/06-networks/NetworksExamples.java) — 20 deterministic Java demos (CIDR, DNS TTL, TCP, TLS…).
+
 | Done | # | Concept | Plain-English meaning | Real-life example | Practice / proof |
 |---|---:|---|---|---|---|
 | ☐ | 1 | **OSI & TCP/IP models** | Layers separate concerns: app to physical signals | Postal system: letter, envelope, sorting, truck, road | Map one HTTPS request through every layer |
@@ -222,6 +250,8 @@ Daily rhythm (90 min): 20 min concept · 40 min proof task · 15 min revision ·
 | ☐ | 20 | **5G/Wi-Fi & last-mile basics** | Radio access, interference, roaming, channel width | Many people talking in room: channels reduce crosstalk | Wi-Fi survey: channel, RSSI, roaming sticky client |
 
 ## Linux & DevOps Foundations
+
+**Code:** [examples/07-linux/linux-examples.sh](examples/07-linux/linux-examples.sh) — 20 safe Bash sections; privileged commands are print-only.
 
 | Done | # | Concept | Plain-English meaning | Real-life example | Practice / proof |
 |---|---:|---|---|---|---|
