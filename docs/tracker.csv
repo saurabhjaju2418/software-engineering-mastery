@@ -1,0 +1,141 @@
+track,number,concept,status,proof_link,review_1d,review_7d,review_30d,mastery_level
+DSA — Data Structures & Algorithms,1,Arrays & complexity,not-started,,,,,aware
+DSA — Data Structures & Algorithms,2,Strings & pattern matching,not-started,,,,,aware
+DSA — Data Structures & Algorithms,3,HashMap & HashSet,not-started,,,,,aware
+DSA — Data Structures & Algorithms,4,Two pointers,not-started,,,,,aware
+DSA — Data Structures & Algorithms,5,Sliding window,not-started,,,,,aware
+DSA — Data Structures & Algorithms,6,Stack,not-started,,,,,aware
+DSA — Data Structures & Algorithms,7,Queue & deque,not-started,,,,,aware
+DSA — Data Structures & Algorithms,8,Linked list,not-started,,,,,aware
+DSA — Data Structures & Algorithms,9,Binary search,not-started,,,,,aware
+DSA — Data Structures & Algorithms,10,Sorting & searching trade-offs,not-started,,,,,aware
+DSA — Data Structures & Algorithms,11,Recursion & divide and conquer,not-started,,,,,aware
+DSA — Data Structures & Algorithms,12,Backtracking,not-started,,,,,aware
+DSA — Data Structures & Algorithms,13,Trees & traversals,not-started,,,,,aware
+DSA — Data Structures & Algorithms,14,Binary Search Tree & balanced trees,not-started,,,,,aware
+DSA — Data Structures & Algorithms,15,Heap / priority queue,not-started,,,,,aware
+DSA — Data Structures & Algorithms,16,Trie,not-started,,,,,aware
+DSA — Data Structures & Algorithms,17,Graphs BFS & DFS,not-started,,,,,aware
+DSA — Data Structures & Algorithms,18,Shortest paths Dijkstra & Bellman-Ford,not-started,,,,,aware
+DSA — Data Structures & Algorithms,19,Union-Find (DSU),not-started,,,,,aware
+DSA — Data Structures & Algorithms,20,Dynamic programming & greedy,not-started,,,,,aware
+System Design,1,Requirements & estimation,not-started,,,,,aware
+System Design,2,Load balancing,not-started,,,,,aware
+System Design,3,Caching & CDN,not-started,,,,,aware
+System Design,4,Database choice SQL vs NoSQL,not-started,,,,,aware
+System Design,5,Sharding & partitioning,not-started,,,,,aware
+System Design,6,Replication & failover,not-started,,,,,aware
+System Design,7,Consistency models CAP/PACELC,not-started,,,,,aware
+System Design,8,Message queues & pub-sub,not-started,,,,,aware
+System Design,9,Rate limiting & throttling,not-started,,,,,aware
+System Design,10,Idempotency & exactly-once illusion,not-started,,,,,aware
+System Design,11,API gateway & BFF,not-started,,,,,aware
+System Design,12,Search & indexing systems,not-started,,,,,aware
+System Design,13,File/media storage & processing,not-started,,,,,aware
+System Design,14,Notifications system,not-started,,,,,aware
+System Design,15,Feed / timeline design,not-started,,,,,aware
+System Design,16,Geo / location systems,not-started,,,,,aware
+System Design,17,Distributed transactions & sagas,not-started,,,,,aware
+System Design,18,Observability & SLOs,not-started,,,,,aware
+System Design,19,Security & abuse prevention,not-started,,,,,aware
+System Design,20,"Cost, capacity & evolution",not-started,,,,,aware
+SQL & Databases,1,"Tables, keys & relationships",not-started,,,,,aware
+SQL & Databases,2,"SELECT, WHERE, ORDER BY, LIMIT",not-started,,,,,aware
+SQL & Databases,3,JOINs inner/left/right/full,not-started,,,,,aware
+SQL & Databases,4,GROUP BY & HAVING,not-started,,,,,aware
+SQL & Databases,5,Subqueries & CTEs,not-started,,,,,aware
+SQL & Databases,6,Window functions,not-started,,,,,aware
+SQL & Databases,7,Indexes B-tree & composite,not-started,,,,,aware
+SQL & Databases,8,Query plans EXPLAIN ANALYZE,not-started,,,,,aware
+SQL & Databases,9,Transactions ACID & isolation,not-started,,,,,aware
+SQL & Databases,10,Locking & deadlocks,not-started,,,,,aware
+SQL & Databases,11,Normalization 1NF-BCNF,not-started,,,,,aware
+SQL & Databases,12,Constraints & data integrity,not-started,,,,,aware
+SQL & Databases,13,Views & materialized views,not-started,,,,,aware
+SQL & Databases,14,"Stored procedures, triggers, functions",not-started,,,,,aware
+SQL & Databases,15,Pagination offset vs keyset,not-started,,,,,aware
+SQL & Databases,16,Full-text search & JSON columns,not-started,,,,,aware
+SQL & Databases,17,Partitioning & archiving,not-started,,,,,aware
+SQL & Databases,18,"Backup, restore & replication",not-started,,,,,aware
+SQL & Databases,19,Migrations & zero-downtime changes,not-started,,,,,aware
+SQL & Databases,20,SQL performance & anti-patterns,not-started,,,,,aware
+APIs,1,REST resources & HTTP methods,not-started,,,,,aware
+APIs,2,Status codes & error format,not-started,,,,,aware
+APIs,3,Request/response design & DTOs,not-started,,,,,aware
+APIs,4,Validation & input sanitization,not-started,,,,,aware
+APIs,5,Authentication JWT & OAuth2/OIDC,not-started,,,,,aware
+APIs,6,Authorization RBAC/ABAC & ownership,not-started,,,,,aware
+APIs,7,"Pagination, filtering, sorting",not-started,,,,,aware
+APIs,8,Versioning & backward compatibility,not-started,,,,,aware
+APIs,9,"Idempotency, retries & timeouts",not-started,,,,,aware
+APIs,10,Rate limiting & quotas,not-started,,,,,aware
+APIs,11,Caching HTTP ETag & Cache-Control,not-started,,,,,aware
+APIs,12,OpenAPI / Swagger contract-first,not-started,,,,,aware
+APIs,13,GraphQL vs REST vs gRPC,not-started,,,,,aware
+APIs,14,Webhooks & event APIs,not-started,,,,,aware
+APIs,15,File upload/download APIs,not-started,,,,,aware
+APIs,16,API security OWASP API Top 10,not-started,,,,,aware
+APIs,17,Testing APIs unit/contract/integration,not-started,,,,,aware
+APIs,18,Observability for APIs,not-started,,,,,aware
+APIs,19,"API gateway, BFF & aggregation",not-started,,,,,aware
+APIs,20,API lifecycle & developer experience,not-started,,,,,aware
+Microservices,1,Monolith vs microservices,not-started,,,,,aware
+Microservices,2,Bounded contexts & DDD basics,not-started,,,,,aware
+Microservices,3,Service decomposition & data ownership,not-started,,,,,aware
+Microservices,4,Sync communication REST/gRPC,not-started,,,,,aware
+Microservices,5,Async messaging events & queues,not-started,,,,,aware
+Microservices,6,Saga & distributed transactions,not-started,,,,,aware
+Microservices,7,Outbox pattern & reliable publishing,not-started,,,,,aware
+Microservices,8,API gateway & service discovery,not-started,,,,,aware
+Microservices,9,"Config, secrets & feature flags",not-started,,,,,aware
+Microservices,10,Resilience circuit breaker bulkhead,not-started,,,,,aware
+Microservices,11,Observability distributed tracing,not-started,,,,,aware
+Microservices,12,Deployment containers & Kubernetes basics,not-started,,,,,aware
+Microservices,13,CI/CD & progressive delivery,not-started,,,,,aware
+Microservices,14,Testing microservices,not-started,,,,,aware
+Microservices,15,Security zero trust & mTLS,not-started,,,,,aware
+Microservices,16,Data consistency & CQRS/event sourcing,not-started,,,,,aware
+Microservices,17,Caching & performance per service,not-started,,,,,aware
+Microservices,18,Scaling & load testing,not-started,,,,,aware
+Microservices,19,Failure modes & chaos basics,not-started,,,,,aware
+Microservices,20,Platform engineering & golden paths,not-started,,,,,aware
+Computer Networks,1,OSI & TCP/IP models,not-started,,,,,aware
+Computer Networks,2,"IP addressing, subnetting, CIDR",not-started,,,,,aware
+Computer Networks,3,DNS resolution,not-started,,,,,aware
+Computer Networks,4,TCP handshake & reliability,not-started,,,,,aware
+Computer Networks,5,UDP & when loss is okay,not-started,,,,,aware
+Computer Networks,6,"HTTP/1.1, HTTP/2, HTTP/3",not-started,,,,,aware
+Computer Networks,7,HTTPS TLS handshake & certificates,not-started,,,,,aware
+Computer Networks,8,WebSockets & SSE & polling,not-started,,,,,aware
+Computer Networks,9,Load balancing L4 vs L7,not-started,,,,,aware
+Computer Networks,10,CDN & edge caching,not-started,,,,,aware
+Computer Networks,11,"NAT, ports & firewalls",not-started,,,,,aware
+Computer Networks,12,Routing & BGP basics,not-started,,,,,aware
+Computer Networks,13,"Latency, bandwidth, throughput, jitter",not-started,,,,,aware
+Computer Networks,14,Congestion control & backpressure,not-started,,,,,aware
+Computer Networks,15,Proxies forward vs reverse,not-started,,,,,aware
+Computer Networks,16,VPN & private networking VPC,not-started,,,,,aware
+Computer Networks,17,Email & messaging protocols SMTP/IMAP,not-started,,,,,aware
+Computer Networks,18,Network troubleshooting toolbox,not-started,,,,,aware
+Computer Networks,19,Network security attacks & defence,not-started,,,,,aware
+Computer Networks,20,5G/Wi-Fi & last-mile basics,not-started,,,,,aware
+Linux & DevOps Foundations,1,Filesystem hierarchy & permissions,not-started,,,,,aware
+Linux & DevOps Foundations,2,Shell navigation & file operations,not-started,,,,,aware
+Linux & DevOps Foundations,3,Text processing grep sed awk cut sort uniq,not-started,,,,,aware
+Linux & DevOps Foundations,4,"Pipes, redirection & exit codes",not-started,,,,,aware
+Linux & DevOps Foundations,5,"Users, groups, sudo & SSH keys",not-started,,,,,aware
+Linux & DevOps Foundations,6,"Processes, signals & systemd",not-started,,,,,aware
+Linux & DevOps Foundations,7,Package management & repositories,not-started,,,,,aware
+Linux & DevOps Foundations,8,"Disk, mounts & storage df du lsblk",not-started,,,,,aware
+Linux & DevOps Foundations,9,"Memory, CPU & performance top vmstat iostat",not-started,,,,,aware
+Linux & DevOps Foundations,10,Networking tools ip ss curl dig tcpdump,not-started,,,,,aware
+Linux & DevOps Foundations,11,Logs & journald log rotation,not-started,,,,,aware
+Linux & DevOps Foundations,12,Cron & timers scheduling,not-started,,,,,aware
+Linux & DevOps Foundations,13,Bash scripting functions & error handling,not-started,,,,,aware
+Linux & DevOps Foundations,14,Environment variables & PATH,not-started,,,,,aware
+Linux & DevOps Foundations,15,"Archives, compression & rsync",not-started,,,,,aware
+Linux & DevOps Foundations,16,Git on Linux daily workflow,not-started,,,,,aware
+Linux & DevOps Foundations,17,Docker basics images containers volumes,not-started,,,,,aware
+Linux & DevOps Foundations,18,Firewall & hardening ufw/fail2ban,not-started,,,,,aware
+Linux & DevOps Foundations,19,Monitoring & alerting basics,not-started,,,,,aware
+Linux & DevOps Foundations,20,"Backup, restore & disaster recovery",not-started,,,,,aware
